@@ -30,7 +30,7 @@
                     <div class="col-xl-8">
                         <div class="text-center text-white">
                             <h1 class="mb-3">Taylor Stewart</h1>
-                            <p class="lead mb-0">Environmental Science Major | Geography & Urban Studies Minor | GIS Certificate</p>
+                            <p class="lead mb-0">Environmental Science Major | Geography &amp; Urban Studies Minor | GIS Certificate</p>
                         </div>
                     </div>
                 </div>
@@ -50,14 +50,14 @@
                     <div class="col-lg-4">
                         <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
                             <div class="features-icons-icon d-flex"><i class="bi-building m-auto text-primary"></i></div>
-                            <h3>Geography & Urban Studies</h3>
+                            <h3>Geography &amp; Urban Studies</h3>
                             <p class="lead mb-0">Analyzing urban planning, demographic patterns, and human-environment interactions.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
                         <div class="features-icons-item mx-auto mb-0 mb-lg-3">
                             <div class="features-icons-icon d-flex"><i class="bi-map m-auto text-primary"></i></div>
-                            <h3>GIS & Spatial Analysis</h3>
+                            <h3>GIS &amp; Spatial Analysis</h3>
                             <p class="lead mb-0">Cartographic design, spatial modeling, and geospatial visualization using ArcGIS.</p>
                         </div>
                     </div>
@@ -68,27 +68,44 @@
         <section class="showcase">
             <div class="container-fluid p-0">
                 <!-- Project 1: Flint, MI Tap Water Vulnerability -->
-                <div class="row g-0">
-                    <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/img/flint-water-vulnerability.png'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f8f9fa;"></div>
-                    <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                        <h2>Flint, MI: High Risk Tap Water Vulnerability Zones</h2>
-                        <p class="lead mb-0">Conducted a multi-layer spatial overlay in ArcGIS to identify the neighborhoods in Flint, Michigan facing the highest tap water contamination risks. Integrated city ward boundaries, local waterways, and EPA Toxics Release Inventory (TRI) facility locations to pinpoint overlapping high-risk vulnerability zones across Wards 1-7.</p>
+                <div class="row g-0 border-bottom">
+                    <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/img/flint-water-vulnerability.png'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f8f9fa; min-height: 550px;"></div>
+                    <div class="col-lg-6 order-lg-1 my-auto showcase-text p-4 p-lg-5">
+                        <h2 class="mb-3">Flint, MI: High Risk Tap Water Vulnerability Zones</h2>
+                        <p class="lead mb-3">
+                            Public health and environmental justice challenges in Flint, Michigan highlight the urgent need to pinpoint where industrial pollution intersects with local water infrastructure. To solve the problem of identifying which residential neighborhoods face the greatest compounded exposure to tap water contamination, I mapped the spatial relationship between municipal ward boundaries, surface waterways, and EPA Toxics Release Inventory (TRI) facilities. The resulting overlay isolates specific high-risk vulnerability zones concentrated across central and eastern Flint, particularly within Wards 4, 5, 6, and 7 along the Flint River corridor. While this analysis successfully narrows down priority areas for water quality monitoring and remediation outreach, it represents a partial solution that could be expanded by incorporating household-level lead service line inventories.
+                        </p>
+                        <div class="p-3 bg-light rounded border-start border-primary border-4">
+                            <strong>GIS Tools &amp; Skills Used:</strong> Multi-layer spatial overlay, buffer proximity analysis, intersect geoprocessing, attribute querying, coordinate system projection alignment, custom symbology, and cartographic layout design in ArcGIS.
+                        </div>
                     </div>
                 </div>
+
                 <!-- Project 2: Philadelphia Schools & Bike Network Access -->
-                <div class="row g-0">
-                    <div class="col-lg-6 text-white showcase-img" style="background-image: url('assets/img/Philly-Schools.png'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f8f9fa;"></div>
-                    <div class="col-lg-6 my-auto showcase-text">
-                        <h2>Philadelphia High-Enrollment Schools &amp; Bike Network Proximity</h2>
-                        <p class="lead mb-0">Identified Philadelphia neighborhoods containing school district schools that enroll more than 1,200 students and sit within 0.1 miles of the city's bike network. Combined school enrollment filtering, proximity analysis, and Philadelphia planning neighborhood boundaries to highlight active-commuting access across the city.</p>
+                <div class="row g-0 border-bottom">
+                    <div class="col-lg-6 text-white showcase-img" style="background-image: url('assets/img/Philly-Schools.png'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f8f9fa; min-height: 550px;"></div>
+                    <div class="col-lg-6 my-auto showcase-text p-4 p-lg-5">
+                        <h2 class="mb-3">Philadelphia High-Enrollment Schools &amp; Bike Network Proximity</h2>
+                        <p class="lead mb-3">
+                            Promoting safe, active commuting for students in large urban school districts requires understanding whether high-capacity campuses are directly connected to protected cycling infrastructure. To address this urban mobility question in Philadelphia, I filtered School District of Philadelphia campuses to identify schools enrolling more than 1,200 students that also lie within 0.1 miles of the city's existing bike network. By linking those qualifying campuses to Philadelphia planning neighborhood boundaries, the map highlights a distinct cluster of well-connected neighborhoods across North and Northeast Philadelphia. This spatial selection helps urban planners and school officials see where bike-to-school infrastructure is already accessible and where large student populations still lack safe nearby bike routes.
+                        </p>
+                        <div class="p-3 bg-light rounded border-start border-primary border-4">
+                            <strong>GIS Tools &amp; Skills Used:</strong> Select by Attributes (SQL enrollment filtering), Select by Location (0.1-mile spatial proximity query), spatial joins, vector layer overlay, custom highlight symbology, and map layout creation in ArcGIS.
+                        </div>
                     </div>
                 </div>
+
                 <!-- Project 3: Occupied Housing in Miami-Dade County -->
                 <div class="row g-0">
-                    <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/img/Occupied-Housing.png'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f8f9fa;"></div>
-                    <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                        <h2>Occupied Housing by Census Tract in Miami-Dade County</h2>
-                        <p class="lead mb-0">Created a graduated-color choropleth map in ArcGIS analyzing occupied housing percentages across Miami-Dade County census tracts. Joined U.S. Census housing data to tract boundaries and applied quantile/natural-break classification symbology to visualize residential occupancy patterns from inland suburbs to coastal corridors.</p>
+                    <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/img/Occupied-Housing.png'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #f8f9fa; min-height: 550px;"></div>
+                    <div class="col-lg-6 order-lg-1 my-auto showcase-text p-4 p-lg-5">
+                        <h2 class="mb-3">Occupied Housing by Census Tract in Miami-Dade County</h2>
+                        <p class="lead mb-3">
+                            Housing occupancy rates across major coastal metropolitan areas vary dramatically between year-round residential communities and seasonal or commercial zones. To visualize how residential stability is distributed across Miami-Dade County, I mapped the percentage of occupied housing units at the census tract level. The choropleth classification reveals consistently high occupancy rates (above 79%) across inland suburban tracts, contrasted against noticeably lower occupancy percentages along coastal barrier islands and downtown corridors influenced by vacation properties and short-term rentals. Although tract-level aggregation captures broad countywide housing patterns, pairing these results with median income or seasonal vacancy data would provide an even deeper look into local housing affordability.
+                        </p>
+                        <div class="p-3 bg-light rounded border-start border-primary border-4">
+                            <strong>GIS Tools &amp; Skills Used:</strong> Tabular attribute joins (linking U.S. Census housing tables to tract shapefiles), choropleth map design, graduated-color quantile/natural-break data classification, and cartographic layout composition in ArcGIS.
+                        </div>
                     </div>
                 </div>
             </div>
@@ -99,7 +116,7 @@
                 <h2 class="mb-4">About Me</h2>
                 <div class="row justify-content-center">
                     <div class="col-lg-8">
-                        <p class="lead mb-0">I am an undergraduate student majoring in Environmental Science (Ecology concentration) with a minor in Geography and Urban Studies and a certification in Geographic Information Systems (GIS). I am passionate about using spatial data and environmental research to support sustainable communities and environmental consulting.</p>
+                        <p class="lead mb-0">I am an undergraduate student majoring in Environmental Science with a minor in Geography and Urban Studies and a certification in Geographic Information Systems (GIS). I am passionate about using spatial data and environmental research to support sustainable communities, clean water initiatives, and environmental consulting.</p>
                     </div>
                 </div>
             </div>
